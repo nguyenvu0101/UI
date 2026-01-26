@@ -95,9 +95,141 @@ header {
 main {
     width: 896px;
     margin: 0 auto;
+
 }
-.breadcrumb{
+
+.breadcrumb {
     width: 864px;
     height: 20px;
     margin-top: 32px;
 }
+
+.breadcrumb-list {
+    width: 864px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.breadcrumb-list li {
+    color: #111827;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.article {
+    width: 864px;
+    height: 3204.75px;
+    margin-top: 24px;
+    border-radius: 8px;
+    border: 1px solid #E5E7EB;
+}
+
+.article-header {
+    width: 862px;
+    height: 244px;
+}
+
+.article-meta {
+    width: 798px;
+    height: 28px;
+    margin-top: 32px;
+    margin-left: 32px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.category {
+    width: 102.375px;
+    height: 28px;
+    border-radius: 9999px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #0369A1;
+    background-color: #E0F2FE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.separator {
+    width: 9px;
+    height: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #9CA3AF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.read-time {
+    width: max-content;
+    height: 20px;
+    margin-top: 4px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #4B5563;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.article-title {
+    width: 638px;
+    height: 76px;
+    font-weight: 700;
+    font-size: 30px;
+    color: #111827;
+    margin-left: 32px;
+    margin-top: 16px;
+}
+.article-info{
+    width: 798px;
+    height: 44px;
+    margin-top: 15px;
+    margin-left: 32px;
+    display: flex;
+    align-items: center;
+}
+.author-section{
+    width:154.09375px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.author-avatar{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}
+.author-text{
+    width: 102.09375px;
+    height: 44px;
+}
+.author-name{
+    width: 82px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    color: #111827;
+}
+.date{
+    width: 96px;
+    height: 20px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #4B5563;
+}
+.article-actions{
+    width: 107.703125px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
