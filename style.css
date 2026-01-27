@@ -121,22 +121,22 @@ main {
 
 .article {
     width: 864px;
-    height: 3204.75px;
     margin-top: 24px;
     border-radius: 8px;
     border: 1px solid #E5E7EB;
+    overflow: hidden;
 }
 
 .article-header {
     width: 862px;
     height: 244px;
+    padding: 0 32px;
 }
 
 .article-meta {
     width: 798px;
     height: 28px;
     margin-top: 32px;
-    margin-left: 32px;
     display: flex;
     align-items: center;
     gap: 8px;
@@ -184,7 +184,6 @@ main {
     font-weight: 700;
     font-size: 30px;
     color: #111827;
-    margin-left: 32px;
     margin-top: 16px;
 }
 
@@ -192,7 +191,6 @@ main {
     width: 798px;
     height: 44px;
     margin-top: 15px;
-    margin-left: 32px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -277,7 +275,6 @@ main {
 .article-featured-image {
     width: 862px;
     height: 320px;
-    border: 1px solid #E5E7EB;
 }
 
 .article-featured-image img {
@@ -289,14 +286,11 @@ main {
 
 .article-body {
     width: 862px;
-    height: 2397.75px;
     background-color: white;
-    border: 1px solid #E5E7EB;
 }
 
 .article-content {
     width: 798px;
-    height: 2501.75px;
     margin: 32px;
 }
 
@@ -531,7 +525,8 @@ main {
     font-size: 16px;
     color: #374151;
 }
-.pro-tip{
+
+.pro-tip {
     width: 798px;
     height: 138px;
     margin-top: 32px;
@@ -540,7 +535,8 @@ main {
     border: 1px solid #BFDBFE;
     padding: 25px;
 }
-.pro-tip h4{
+
+.pro-tip h4 {
     width: 748px;
     height: 28px;
     font-weight: 600;
@@ -548,7 +544,8 @@ main {
     color: #1E3A8A;
     margin-bottom: 12px;
 }
-.pro-tip p{
+
+.pro-tip p {
     width: 748px;
     height: 48px;
     font-weight: 400;
@@ -557,4 +554,165 @@ main {
     letter-spacing: -0.5px;
     font-size: 16px;
     color: #1E40AF;
+}
+
+.article-content-h2-2 {
+    width: max-content;
+    height: 32px;
+    margin-top: 32px;
+    font-weight: 700;
+    font-size: 24px;
+    color: #111827;
+}
+
+.article-content-p8 {
+    width: 712px;
+    height: 78px;
+    margin-top: 16px;
+    font-weight: 400;
+    font-style: Regular;
+    line-height: 26px;
+    letter-spacing: -0.5px;
+    font-size: 16px;
+    color: #374151;
+}
+
+.article-content-p9 {
+    width: 735px;
+    height: 78px;
+    margin-top: 16px;
+    font-weight: 400;
+    font-style: Regular;
+    line-height: 26px;
+    letter-spacing: -0.5px;
+    font-size: 16px;
+    color: #374151;
+}
+
+.article-footer {
+    width: 862px;
+    height: 73px;
+    padding: 25px 32px 24px 32px;
+    background-color: #F9FAFB;
+    border-top: 1px solid #E5E7EB;
+}
+
+.tags-social-wrapper {
+    width: 798px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+}
+
+.tags-section {
+    width: max-content;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 17.89px;
+}
+
+.tags-label {
+    width: max-content;
+    height: 24px;
+    font-weight: 400;
+    font-style: Regular;
+    display: flex;
+    align-items: center;
+    letter-spacing: -0.5px;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.tags-section .tags-list {
+    width: max-content;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tags-list .tag {
+    width: max-content;
+    height: 24px;
+    padding: 4px 10.11px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: #374151;
+    background-color: #E5E7EB;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.social-share {
+    width: 78px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.social-btn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.author-bio {
+    width: 864px;
+    height: 174px;
+    margin-top: 32px;
+    padding:25px;
+}
+
+.author-bio-content {
+    width: 814px;
+    height: 124px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.author-bio-content img {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.author-bio-text h3{
+    width: max-content;
+    height: 28px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #111827;
+}
+
+.author-bio-text p{
+    width: 623px;
+    height: 52px;
+    font-weight: 400;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    font-style: Regular;
+    line-height: 26px;
+    letter-spacing: -0.5px;
+    font-size: 16px;
+    color: #374151;
+}
+.author-social-links{
+    width: 734px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
